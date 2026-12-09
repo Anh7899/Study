@@ -1,0 +1,38 @@
+PHCN HÔ HẤP — CHANGELOG v3.0
+Ngày cập nhật: 09/12/2026
+
+1. CAT
+- Dựng lại phiếu 8 câu dạng bảng: mô tả mức 0, sáu nút tròn 0–5, mô tả mức 5, điểm từng câu và tổng điểm.
+- Khôi phục mô tả từng cặp đầu mút tiếng Việt theo phiếu CAT chính thức.
+- Phân biệt dải mô tả mức ảnh hưởng ở Phụ lục 2 và ngưỡng CAT dùng phân nhóm GOLD ABE 2026.
+
+2. mMRC
+- Chuyển thành bảng 5 mức, mỗi mức là một nút chọn duy nhất.
+- Hoàn thiện mô tả từng mức 0–4 và ngưỡng mMRC ≥2.
+
+3. VAS
+- Thanh trượt lớn, không có vạch chia trung gian, mô phỏng đường 100 mm.
+- Hiển thị đồng thời mm và cm; ghi rõ khác biệt giữa VAS và NRS.
+
+4. NEWS2 / GCS / Borg
+- Sửa cách tính SpO2 Scale 2 theo khí phòng hay đang thở oxy.
+- Giữ xác nhận chỉ định Scale 2.
+- Bổ sung hướng dẫn NT trong GCS; hoàn thiện nhãn mô tả Borg RPE.
+
+5. 6MWT
+- Mở rộng ghi nhận trước, trong và sau test; có SpO2/mạch theo phút, số lần nghỉ, thời gian nghỉ, lý do dừng, oxy, Borg và biến chứng.
+- Thêm kiểm tra an toàn theo Hướng dẫn COPD Bộ Y tế 2026.
+- Tự tính 6MWD dự đoán theo tuổi, giới, chiều cao, cân nặng nếu đủ dữ liệu.
+- So sánh với lần đo trước và kiểm tra chéo số vòng/quãng đường.
+
+6. MRC sức cơ / FIM
+- MRC Sum Score: đủ 6 nhóm cơ hai bên, tổng /60.
+- Sửa tổng điểm nhận thức FIM từ đủ 5 mục (13–17).
+
+7. COPD GOLD ABE 2026
+- Thêm phiếu phân nhóm A/B/E dựa trên CAT/mMRC và tiền sử đợt cấp trung bình/nặng trong 12 tháng.
+
+8. Giao diện / xuất Word
+- Tăng khả năng đọc, vùng bấm và bố cục responsive cho máy tính/điện thoại.
+- Bổ sung giới tính, chiều cao, cân nặng trong hồ sơ để tính 6MWD dự đoán.
+- Giữ lưu cục bộ và xuất Word riêng lẻ hoặc tổng hợp.
